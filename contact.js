@@ -45,7 +45,7 @@
         throw new Error(data.error || 'Server error');
       }
     } catch (err) {
-      msg.textContent = 'Something went wrong — please email directly at dan@trotline.ai or call (850) 768-2655.';
+      msg.textContent = 'Something went wrong — please email directly at DanielLWeidman@trotline.ai or call (850) 768-2655.';
       msg.className = 'form-message error';
     }
 
